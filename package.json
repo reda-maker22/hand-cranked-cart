@@ -1,0 +1,25 @@
+{
+  "name": "hand-cranked-cart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D drive simulator of the ME210 Hand-Cranked Cart (KFUPM, Sec 02, Team 03)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --outDir docs --emptyOutDir",
+    "preview": "vite preview --outDir docs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "zustand": "^4.5.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21"
+  }
+}
